@@ -1,6 +1,8 @@
 # sleuth paper analysis
 
-This repo contains all of the code to reproduce the results in the sleuth paper.
+This repository contains the analysis for [Differential analysis of RNA-seq incorporating quantification uncertainty](https://doi.org/10.1038/nmeth.4324).
+
+Corrections to the supplementary methods are [here](correction/README.md).
 
 The repository at https://github.com/pachterlab/sleuth_paper_analysis should always have an updated version that is hopefully bug free.
 
